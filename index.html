@@ -4,11 +4,80 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
     <title>Practice session</title>
+    <style>
+        .customStyle {
+            background-color: #f00;
+        }
+    </style>
 </head>
 
 <body>
-    <button onclick="stop()">Clear</button>
+
+    <div class="container customStyle">
+        <div class="row">
+            <div class="col-12 col-md-6 col-lg">This is col</div>
+            <div class="col-12 col-md-6 col-lg">This is col</div>
+            <div class="col-12 col-md-6 col-lg">This is col</div>
+            <div class="col-12 col-md-6 col-lg">This is col</div>
+        </div>
+    </div>
+
+    <hr>
+    <div class="container">
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4">
+            <div class="col">This is col</div>
+            <div class="col">This is col</div>
+            <div class="col">This is col</div>
+            <div class="col">This is col</div>
+        </div>
+    </div>
+
+    <hr>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-3">test</div>
+            <div class="col-3">test</div>
+            <div class="col-3">test</div>
+            <div class="col-3">test</div>
+        </div>
+    </div>
+
+    <hr>
+    <table class="table">
+        <thead>
+            <tr>
+                <th scope="col">#</th>
+                <th scope="col">First</th>
+                <th scope="col">Last</th>
+                <th scope="col">Handle</th>
+            </tr>
+        </thead>
+        <tbody class="table-group-divider">
+            <tr>
+                <th scope="row">1</th>
+                <td>Mark</td>
+                <td>Otto</td>
+                <td>@mdo</td>
+            </tr>
+            <tr>
+                <th scope="row">2</th>
+                <td>Jacob</td>
+                <td>Thornton</td>
+                <td>@fat</td>
+            </tr>
+            <tr>
+                <th scope="row">3</th>
+                <td>John</td>
+                <td>Doe</td>
+                <td>@social</td>
+            </tr>
+        </tbody>
+    </table>
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
     <script src="./js/main.js"></script>
 </body>
 
