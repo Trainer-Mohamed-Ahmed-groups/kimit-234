@@ -1,23 +1,3 @@
-'use strict';
-// Create a function that returns the sum of the two lowest positive numbers given an array of minimum 4 positive integers. No floats or non-positive integers will be passed.
+// Jaden Smith, the son of Will Smith, is the star of films such as The Karate Kid (2010) and After Earth (2013). . When writing on Twitter, he is known for almost always capitalizing every word. For simplicity, you'll have to capitalize each word, check out how contractions are expected to be in the example below.
 
-// For example, when an array is passed like [19, 5, 42, 2, 77], the output should be 7.
-
-// [10, 343445353, 3453445, 3453545353453] should return 3453455.
-
-///////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-/*
-Given two integers a and b, which can be positive or negative, find the sum of all the integers between and including them and return it. If the two numbers are equal return a or b.
-
-Note: a and b are not ordered!
-
-*/
-/*
-Examples:
-    (1, 0) --> 1 (1 + 0 = 1)
-    (1, 2) --> 3 (1 + 2 = 3)
-    (0, 1) --> 1 (0 + 1 = 1)
-    (1, 1) --> 1 (1 since both are same)
-    (-1, 0) --> -1 (-1 + 0 = -1)
-    (-1, 2) --> 2 (-1 + 0 + 1 + 2 = 2)
-*/
+// Your task is to convert strings to how they would be written by Jaden Smith. The strings are actual quotes from Jaden Smith, but they are not capitalized in the same way he originally typed them.
