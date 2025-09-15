@@ -1,0 +1,6 @@
+@mixin rounded($num, $num2:5px) {
+    border-radius: $num;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.3);
+    padding: $num2;
+    margin: $num2;
+}

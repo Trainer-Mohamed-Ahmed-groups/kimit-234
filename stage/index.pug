@@ -1,0 +1,14 @@
+-title = "home page"
+doctype html
+html(lang="en")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        link(rel="stylesheet", href="css/style.css")
+        title #{title}
+    body
+        include ./pug/layout/nav.pug
+        div Hello
+            h1 Hello, World! again :)
+            p.now#custom This is testing pug. This is Word file.
+            input(type="text" placeholder="Enter text here")

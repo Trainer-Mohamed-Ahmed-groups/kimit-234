@@ -1,0 +1,5 @@
+Install :  npm install pug pug-cli -g
+Run server : pug stage/*.pug -o dist -w -P
+
+///////////////////////////////////////////
+Run server for SCSS : sass stage/scss:dist/css -w

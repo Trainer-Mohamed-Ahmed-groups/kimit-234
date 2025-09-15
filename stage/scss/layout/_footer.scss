@@ -1,0 +1,21 @@
+@use '../helpers/variables'as *;
+@use '../helpers/mixins'as *;
+
+footer {
+    font-weight: bold;
+    color: $main_color;
+    background-color: var(--primary-color);
+
+    >div {
+        color: green;
+
+        span {
+            color: black;
+            @include rounded(5px, 20px);
+
+            &:hover {
+                color: yellow;
+            }
+        }
+    }
+}
