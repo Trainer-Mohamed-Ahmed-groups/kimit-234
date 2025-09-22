@@ -4,11 +4,45 @@ html(lang="en")
     head
         meta(charset="UTF-8")
         meta(name="viewport", content="width=device-width, initial-scale=1.0")
-        link(rel="stylesheet", href="css/style.css")
+        link(href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous")
+
         title #{title}
     body
-        include ./pug/layout/nav.pug
-        div Hello
-            h1 Hello, World! again :)
-            p.now#custom This is testing pug. This is Word file.
-            input(type="text" placeholder="Enter text here")
+        form(action="")
+            input(type="password" name="username")
+            input(type="text" name="username")
+            input(type="text" name="username")
+            input(type="text" name="username")
+        button.btn.btn-primary(onclick='setAttr()') Click me
+        form(action="")
+        img(src="", alt="")
+        img(src="", alt="")
+        img(src="", alt="")
+
+        hr
+        p#testId
+        p.testClass test P
+        .parent
+            p.testClass test P First
+            p.testClass test P
+            section
+                p test P
+
+        hr
+        .container
+            .row.g-3
+                .col-9
+                    input.form-control#passwordInput(type='password')
+                .col-3
+                    button.btn.btn-info#showBtn(onclick='showHidePassword()') Show password
+        hr
+        .container
+            .row.g-3
+                .col-9
+                    input.form-control#tasksInput(type='text')
+                .col-3
+                    button.btn.btn-success(onclick='addTasks()') Add task
+                .col-12
+                    ul#tasksOutput.list-group
+        hr
+        script(src="./js/main.js")
