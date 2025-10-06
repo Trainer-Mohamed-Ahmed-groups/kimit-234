@@ -1,74 +1,82 @@
-var myHTwo = document.createElement("h2"),
-    myText = document.createTextNode('This is from Js'),
-    myOutput = document.getElementById('output'),
-    myComment = document.createComment("This is comment")
+var parent = document.getElementById("parent")
+console.log(parent);
+
+console.log(parent.children);
+console.log(parent.childNodes);
+console.log(parent.firstElementChild);
+console.log(parent.lastElementChild);
+console.log(parent.firstChild);
+console.log(parent.lastChild);
+
+var externalChild = document.createElement("div");
+externalChild.innerHTML = "External"
+
+// parent.appendChild(externalChild)
 
 
-myHTwo.className = 'text-center mt-4'
-myHTwo.append(myText);
-myOutput.appendChild(myComment)
-myOutput.appendChild(myHTwo)
+// parent.insertBefore(externalChild, parent.firstElementChild)
+parent.insertBefore(externalChild, parent.children[3])
+parent.removeChild(parent.children[0])
 
-console.log(myHTwo);
-console.log(myOutput);
-
-
-// myOutput.innerHTML = `<h2>This is new Es6</h2>`;
-
-console.log(document.forms);
-console.log(document.images);
+console.log("*".repeat(20));
+console.log(parent.children[2]);
+console.log(parent.children[2].nextElementSibling);
+console.log(parent.children[2].previousElementSibling);
 
 
-var myUl = document.getElementById("myUl");
 
-console.log(myUl);
-console.log(myUl.children);
-console.log(myUl.childNodes);
-myUl.style.color = "#F00";
-myUl.style.backgroundColor = "rgba(71, 235, 85, 1)";
+var myBtn = document.querySelector('#myBtn');
 
-/////////////////////////////////////////////////////////////////
-var classExplain = document.querySelector("#classExplain");
-
-console.log(classExplain);
+console.log(myBtn);
 
 
-testBtn.onclick = function (ev) {
-    // classExplain.className = 'text-primary';
-    console.log(classExplain.classList);
-    // classExplain.classList.add('text-white')
-    // classExplain.classList.remove('mb-4')
-    // console.log(classExplain.classList.contains('bg-success'));
-    classExplain.classList.toggle('text-white')
-    // console.log(classExplain.classList.items());
+function sayHello() {
+    console.log("Hello");
+}
+function sayHello2() {
+    console.log("Hello 2");
+}
+
+// myBtn.onclick = sayHello;
+
+// myBtn.onclick = sayHello2;
+
+// myBtn.addEventListener('click', sayHello)
+// myBtn.addEventListener('click', sayHello2)
+
+// myBtn.addEventListener('dblclick', sayHello)
+// myBtn.addEventListener('contextmenu', sayHello)
+myBtn.addEventListener('contextmenu', sayHello)
+
+
+
+var loaderContainer = document.getElementById("loader_container")
+
+window.addEventListener('load', function () {
+    console.log("Loaded");
+    loaderContainer.style.display = "none";
+})
+
+var output = document.getElementById('output');
+// document.querySelector('#myInput').addEventListener('change', (ev) => {
+// document.querySelector('#myInput').addEventListener('focus', (ev) => {
+// document.querySelector('#myInput').addEventListener('blur', (ev) => {
+// document.querySelector('#myInput').addEventListener('keydown', (ev) => {
+// document.querySelector('#myInput').addEventListener('keypress', (ev) => {
+document.querySelector('#myInput').addEventListener('keyup', (ev) => {
+    output.textContent = ev.target.value;
+})
+
+document.forms[0].addEventListener('submit', (ev) => {
+    ev.preventDefault();
     console.log(ev);
+    console.log('Form submitted');
+})
+
+function onFunction() {
+    document.getElementById("demo").innerHTML = "Your browser is working online.";
 }
 
-
-document.getElementById('myInput').onchange = function (event) {
-    console.log(event);
-    console.log(event.target.value);
+function offFunction() {
+    document.getElementById("demo").innerHTML = "Your browser is working offline.";
 }
-
-
-var usernameInput = document.getElementById("username"),
-    errorOutput = document.getElementById('error');
-
-console.log(usernameInput);
-console.log(errorOutput);
-
-document.forms[0].onsubmit = function (ev) {
-    if (usernameInput.value.match(/^\+(\d{1,3})[-\s]?(\d{6,12})$/)) {
-        alert("OK")
-    }
-    else {
-        ev.preventDefault()
-        errorOutput.innerHTML = `${usernameInput.value} Error`;
-        errorOutput.classList.add('text-danger')
-    }
-}
-
-
-// /^\+(\d{1,3})[-\s]?(\d{6,12})$/
-
-// +20-012101245
