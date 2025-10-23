@@ -1,0 +1,65 @@
+Task 1: Create E-commerce Product Listing Page
+
+Description:
+Develop a page that displays a list of products for the e-commerce platform. The page should retrieve product data from the backend or a mock API and present it in a user-friendly, responsive layout. Each product should display key information such as product image, name, price, and a short description. Include functionality to navigate to a detailed view of each product.
+
+Requirements:
+
+Fetch and display all available products.
+
+Each product card should include:
+
+Image
+
+Title
+
+Price
+
+Short description or category
+
+Implement pagination or infinite scrolling (if needed).
+
+Each product should link to its detailed view page.
+
+Ensure mobile responsiveness and a clean UI.
+
+Acceptance Criteria:
+
+Products are displayed correctly and load dynamically.
+
+Each product links to its corresponding details page.
+
+The layout adjusts properly on mobile and desktop devices.
+
+Task 2: Create Product Details Page with Search Query Support
+
+Description:
+Build a product details page that displays information for a specific product based on a search query parameter (e.g., ?productId=123 or ?name=ProductName). The page should fetch detailed information such as full description, images, price, availability, and related products.
+
+Requirements:
+
+Read query parameters from the URL.
+
+Fetch product details using the query parameter (ID or name).
+
+Display:
+
+Product images (main + gallery)
+
+Title and description
+
+Price and availability status
+
+Add to Cart / Buy Now button
+
+Related or recommended products (optional)
+
+Handle loading and error states gracefully (e.g., product not found).
+
+Acceptance Criteria:
+
+The correct product details load based on the search query.
+
+Invalid or missing query parameters show an appropriate error or fallback message.
+
+The page layout and design match the e-commerce theme.
