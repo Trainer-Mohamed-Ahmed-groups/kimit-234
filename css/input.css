@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+    --main: red;
+    --main-font: "Cairo", "sans-serif";
+}
+@layer components {
+    .typography {
+        @apply text-cyan-700;
+        a {
+            color: var(--color-blue-500);
+            &:hover {
+                color: var(--color-blue-800);
+            }
+        }
+    }
+    .main_btn {
+        @apply h-8 w-20 bg-gray-600 text-white p-2;
+    }
+}
